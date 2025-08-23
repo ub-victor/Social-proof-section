@@ -1,0 +1,139 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: hsl(0, 0%, 100%);
+  line-height: 1.5;
+  color: hsl(300, 43%, 22%);
+}
+
+/* Container layout */
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+/* Header*/
+.header {
+  text-align: left;
+  margin-bottom: 2rem;
+}
+
+.header h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: hsl(300, 43%, 22%);
+}
+
+.header p {
+  max-width: 400px;
+  color: hsl(303, 10%, 53%);
+}
+
+/* Ratings */
+
+.ratings {
+  margin: 2rem 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.rating {
+  background-color: hsl(300, 24%, 96%);
+  padding: 1rem;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  font-weight: bold;
+  color: hsl(300, 43%, 22%);
+}
+
+.rating img {
+  width: 20px;
+  height: 20px;
+}
+
+/* Testimonials */
+
+.testimonials {
+  display: flex;
+  gap: 1rem;
+  margin-top: 3rem;
+}
+
+.card {
+  background-color: hsl(300, 43%, 22%);
+  color: white;
+  border-radius: 10px;
+  padding: 1.5rem;
+  flex: 1;
+}
+
+.user {
+  display: flex;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.user img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  margin-right: 1rem;
+}
+
+.verified {
+  color: hsl(333, 80%, 67%);
+  font-size: 0.9rem;
+}
+
+.review {
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+/* Mobile default (stacked layout) */
+.testimonials {
+  flex-direction: column;
+}
+
+/* Larger screens (tablet/desktop) */
+@media (min-width: 768px) {
+  .ratings {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .testimonials {
+    flex-direction: row;
+  }
+
+  .header {
+    text-align: left;
+    max-width: 600px;
+  }
+}
+
+body {
+  background: url('/images/bg-pattern-top-desktop.svg') top left no-repeat,
+              url('/images/bg-pattern-bottom-desktop.svg') bottom right no-repeat;
+  background-color: hsl(0, 0%, 100%);
+}
+
+/* Mobile patterns */
+@media (max-width: 768px) {
+  body {
+    background: url('/images/bg-pattern-top-mobile.svg') top left no-repeat,
+                url('/images/bg-pattern-bottom-mobile.svg') bottom right no-repeat;
+  }
+}
+
